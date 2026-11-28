@@ -81,4 +81,4 @@ Traflume помогает продвигать каналы, чаты и бот�
 
 ## 💬 Связаться
 
-[Telegram — @Life_Boze](https://t.me/Life_Boze) · [Мои публичные репозитории](https://github.com/BozemenOfficial?tab=repositories)
+[Telegram — @BozemenOfficial](https://t.me/BozemenOfficial) · [Мои публичные репозитории](https://github.com/BozemenOfficial?tab=repositories)
