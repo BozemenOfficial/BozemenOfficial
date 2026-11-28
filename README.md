@@ -37,7 +37,7 @@ Telegram-Бот для глав кланов в Clash of Clans (CoC) в Telegram
 Traflume помогает продвигать каналы, чаты и ботов в Telegram и монетизировать аудиторию ботов. Я работаю над платформой в команде в роли разработчика.
 
 <p align="center">
-  <a href="https://t.me/TraflumeBot"><img src="https://raw.githubusercontent.com/BozemenOfficial/portfolio/22f618ca4fbb86af86c7922e0a34992d2ddfb160/public/traflume-preview.jpg" width="700" alt="Скриншот главной страницы Traflume" /></a>
+  <a href="https://t.me/TraflumeBot"><img src="./assets/traflume-screenshot.png" width="700" alt="Скриншот главной страницы Traflume" /></a>
 </p>
 
 **Мой вклад**
